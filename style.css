@@ -1,0 +1,86 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+}
+
+/* Navigation */
+.navbar-brand {
+  font-size: 25px;
+  letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  font-weight: bold;
+  color: #172554;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #475569;
+  margin: 20px 0;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #2563eb;
+  border: none;
+  padding: 10px 25px;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+/* Product Cards */
+.product-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.product-card p {
+  color: #2563eb;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .hero {
+    padding: 70px 15px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+}
